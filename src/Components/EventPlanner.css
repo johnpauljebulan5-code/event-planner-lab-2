@@ -4,7 +4,7 @@
     margin: 0 auto;
     padding: 20px;
     text-align: center;
-    background: linear-gradient(135deg, #fee6f0 25%, transparent 25%) -50px 0,
+    background: linear-gradient(135deg, #b2bdb9 25%, transparent 25%) -50px 0,
                 linear-gradient(225deg, #fee6f0 25%, transparent 25%) -50px 0,
                 linear-gradient(315deg, #fee6f0 25%, transparent 25%),
                 linear-gradient(45deg, #fee6f0 25%, transparent 25%);
@@ -22,7 +22,7 @@
   }
   
   .get-started-button {
-    background-color: #f85199;
+    background-color: #5159f8;
     color: #fff;
     border: none;
     padding: 10px 20px;
@@ -49,7 +49,7 @@
   }
   
   .features ul {
-    list-style-type: none;
+    list-style-type: italic;
     padding: 0;
   }
   
@@ -63,7 +63,7 @@
   }
   
   .testimonial p {
-    font-style: italic;
+    font-style: Arial;
   }
   
   .testimonial .author {
@@ -89,7 +89,7 @@
   }
   
   .submit-button {
-    background-color: #f85199;
+    background-color: #51f899;
     color: #fff;
     border: none;
     padding: 10px 20px;
@@ -99,7 +99,7 @@
   }
   
   .submit-button:hover {
-    background-color: #d32b74;
+    background-color: #2bd369;
   }
   
   footer {
@@ -118,15 +118,15 @@
     
 }
 .events_categories ul{
-    background-color: rgba(0,0,0,0.2);
+    background-color: rgba(0, 0, 0, 0.2);
     width: 270px;
     /* padding: 0 10px; */
 }
   .events_categories ul h2{
-    background-color: #e46a9d;
+    background-color: #54409b;
     text-align: center;
     padding: 5px 10px;
-    color: white;
+    color: rgb(255, 255, 255);
   }
   .events_categories ul li{
     list-style-type: none;
